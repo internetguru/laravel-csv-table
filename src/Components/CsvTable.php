@@ -77,7 +77,7 @@ class CsvTable extends Component
     {
         // Default implementation for updating values
         $this->originalData[$row][$column] = $value;
-        $this->data = $this->originalData;
+        // $this->data = $this->originalData;
         $this->sort($this->sortColumn);
     }
 
