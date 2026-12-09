@@ -26,3 +26,6 @@ ehthumbs.db
 
 # Ignore environment files
 .env
+
+# Ignore the lock file, packages resolve dependencies in the application
+composer.lock
